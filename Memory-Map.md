@@ -1,4 +1,4 @@
-------------------------------------------------------------      
+ 
  Memory:         
  54000000 - BBFFFFFF files (~1744MB)     
  30000000 - 53FFFFFF saved processes (~604MB)       
@@ -39,4 +39,3 @@
      7C00 -     8DFF code      
      7B00 -     7BFF Saved 32 bit registers while in 16 bit mode     
    < 7B00            real mode stack     
-------------------------------------------------------------    
