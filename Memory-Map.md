@@ -1,4 +1,4 @@
-## Memory:  
+## Memory  
 ```        
  54000000 - BBFFFFFF files (~1744MB)     
  30000000 - 53FFFFFF saved processes (~604MB)       
