@@ -1,5 +1,5 @@
- ```
- Memory:         
+## Memory:  
+```        
  54000000 - BBFFFFFF files (~1744MB)     
  30000000 - 53FFFFFF saved processes (~604MB)       
  08048000 - 2FFFFFFF current running process (~670MB)       
